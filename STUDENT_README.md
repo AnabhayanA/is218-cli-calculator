@@ -68,7 +68,7 @@ Subtraction, multiplication, and division use the same calculation execution pat
 
 After creating a public repository and pushing this project, open its **Actions** tab and verify that the latest **Calculator tests** run passes. Add the link to the successful run here before submitting:
 
-`Actions run: add your successful run URL here.`
+Actions run: https://github.com/AnabhayanA/is218-cli-calculator/actions/runs/48695703117
 
 ## Submission
 
